@@ -1,0 +1,236 @@
+* {
+    -text-color: blue;
+
+    -primary-color: #cdcdcd;
+    -secondary-color: #e6e6e6;
+    -tertiary-color: #dedede;
+
+    -menu-bar-color: orange;
+    -menu-item-text-color: black;
+
+    -text-field-color: #bbbbbb;
+    -text-field-text-color: #121212;
+
+    -button-normal-color: #dedede;
+    -button-normal-hover-color: #f0f0f0;
+    -button-selected-color: #c1dff5;
+    -button-selected-hover-color: #d5edff;
+
+    -graph-line-color: black;
+    -combo-box-arrow-color: -secondary-color;
+    -graph-and-table-background-color: white;
+}
+
+/*----------| GENERAL |----------*/
+
+.label
+{
+    -fx-text-fill: -text-color;
+}
+
+#foreground
+{
+    -fx-background-color: -secondary-color;
+}
+
+#foreground-secondary
+{
+    -fx-background-color: -tertiary-color;
+}
+
+#background
+{
+    -fx-background-color: -primary-color;
+}
+
+
+
+/*----------| TEXT FIELD |----------*/
+
+.text-field {
+    -fx-background-color: -text-field-color;
+    -fx-text-fill: -text-field-text-color;
+}
+
+
+/*----------| BUTTON / CHECK BOX |----------*/
+
+.button,
+.toggle-button,
+.color-picker,
+.check-box .box,
+.combo-box .list-cell,
+.combo-box .list-view
+{
+    -fx-background-color: -button-normal-color;
+    -fx-text-fill: -text-color;
+}
+
+.button:hover,
+.toggle-button:hover,
+.color-picker:hover,
+.check-box:hover .box,
+.combo-box-base:hover,
+.combo-box-popup .list-view .list-cell:filled:hover
+{
+    -fx-background-color: -button-normal-hover-color;
+}
+
+.button:selected, .button:pressed,
+.toggle-button:selected, .toggle-button:pressed,
+.color-picker:selected, .color-picker:pressed,
+.check-box:selected .box, .check-box:pressed .box,
+.combo-box-popup .list-view .list-cell:filled:selected
+{
+    -fx-background-color: -button-selected-color;
+}
+
+.button:selected:hover,
+.toggle-button:selected:hover,
+.color-picker:selected:hover,
+.check-box:selected:hover .box,
+.combo-box:selected:hover
+{
+    -fx-background-color:  -button-selected-hover-color;
+}
+
+.check-box:selected .mark
+{
+    -fx-background-color: -text-field-text-color;
+}
+
+.check-box .box
+{
+    -fx-pref-width: 20;
+    -fx-pref-height: 20;
+}
+
+.combo-box
+{
+    -fx-background-color: -combo-box-arrow-color;
+}
+
+
+/*----------| MENU BAR |----------*/
+
+#title-bar
+{
+    -fx-background-color: -menu-bar-color;
+    -fx-background-radius: 0;
+    -fx-text-fill: -text-color;
+}
+
+#title-bar .menu-item .label
+{
+    -fx-text-fill: -menu-item-text-color;
+}
+
+/*----------| SLIDER & SCROLL BAR |----------*/
+
+.slider .track,
+.scroll-bar .track
+{
+    -fx-background-color: -text-field-color;
+    -fx-border-color: transparent;
+}
+
+.slider .thumb,
+.scroll-bar .thumb
+{
+    -fx-background-color: -secondary-color;
+    -fx-pref-width: 8;
+    -fx-pref-height: 15;
+}
+
+/*----------| DIALOG |----------*/
+
+.dialog-pane
+{
+    -fx-background-color: -primary-color;
+}
+
+.dialog-pane .header-panel
+{
+    -fx-background-color: -secondary-color;
+}
+
+
+.cell
+{
+    -fx-background-color: white;
+    -fx-text-fill: black;
+    -fx-background-insets: 0, 0 0 100 10;
+}
+
+.radio-button
+{
+    -fx-text-fill: white;
+}
+
+
+
+/*----------| TABLE & LIST VIEW |----------*/
+
+.table-view,
+.list-view
+{
+    -fx-background-color: -graph-and-table-background-color;
+}
+
+.table-view .table-cell:even,
+.list-view .list-cell:even
+{
+    -fx-background-color: -button-normal-color;
+    -fx-text-fill: -text-color;
+    -fx-padding: 0 0 0 0;
+    -fx-border-color: -primary-color;
+    -fx-border-width: 2;
+}
+
+.table-view .table-cell:odd,
+.list-view . list-cell:odd
+{
+    -fx-background-color: -button-normal-hover-color;
+    -fx-text-fill: -text-color;
+    -fx-padding: 0 0 0 0;
+    -fx-border-color: -primary-color;
+    -fx-border-width: 2;
+}
+
+.table-view .column-header,
+.table-view .column-header .filler,
+.table-view .column-header-background .filler,
+.list-view .column-header,
+.list-view .column-header .filler,
+.list-view .column-header-background .filler
+{
+    -fx-background-color: -secondary-color;
+}
+
+.table-view .table-column
+{
+    -fx-alignment: center;
+}
+
+/*----------| CHART |----------*/
+
+.chart
+{
+    -fx-background-color: -secondary-color;
+    -fx-font-size: 20;
+}
+
+.chart-plot-background
+{
+    -fx-background-color: -graph-and-table-background-color;
+}
+
+#number-axis
+{
+    -fx-tick-label-fill: -text-color;
+}
+
+.default-color0.chart-series-line
+{
+    -fx-stroke: -graph-line-color;
+}

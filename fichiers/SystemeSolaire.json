@@ -1,0 +1,102 @@
+[
+  {
+    "positionY": 0,
+    "color": "0xffff00ff",
+    "mass": 1.989E30,
+    "vitesseX": 0,
+    "name": "Soleil",
+    "vitesseY": 0,
+    "radius": 6.9634E8,
+    "positionX": 0
+  },
+  {
+    "positionY": 0,
+    "color": "0x808080ff",
+    "mass": 3.285E23,
+    "vitesseX": 0,
+    "name": "Mercure",
+    "vitesseY": 47400,
+    "radius": 2439700,
+    "positionX": 4.7366E10
+  },
+  {
+    "positionY": 0,
+    "color": "0xf4a460ff",
+    "mass": 4.867E24,
+    "vitesseX": 0,
+    "name": "Vénus",
+    "vitesseY": 47400,
+    "radius": 6051800,
+    "positionX": 1.0867E11
+  },
+  {
+    "positionY": 0,
+    "color": "0x0000ffff",
+    "mass": 5.972E24,
+    "vitesseX": 0,
+    "name": "Terre",
+    "vitesseY": 29784.8,
+    "radius": 6378000,
+    "positionX": 1.4751E11
+  },
+  {
+    "positionY": 0,
+    "color": "0xd3d3d3ff",
+    "mass": 7.3470000000000005E22,
+    "vitesseX": 0,
+    "name": "Lune",
+    "vitesseY": 30807.8,
+    "radius": 1737000,
+    "positionX": 1.478944E11
+  },
+  {
+    "positionY": 0,
+    "color": "0xff8c00ff",
+    "mass": 6.39E23,
+    "vitesseX": 0,
+    "name": "Mars",
+    "vitesseY": 24100,
+    "radius": 3389000,
+    "positionX": 2.3774E11
+  },
+  {
+    "positionY": 0,
+    "color": "0xbc8f8fff",
+    "mass": 1.898E27,
+    "vitesseX": 0,
+    "name": "Jupiter",
+    "vitesseY": 13070,
+    "radius": 6.9911E7,
+    "positionX": 7.5846E11
+  },
+  {
+    "positionY": 0,
+    "color": "0xd2b48cff",
+    "mass": 5.683E26,
+    "vitesseX": 0,
+    "name": "Saturne",
+    "vitesseY": 9690,
+    "radius": 6.0268E7,
+    "positionX": 1.4412E12
+  },
+  {
+    "positionY": 0,
+    "color": "0x87ceebff",
+    "mass": 8.681E25,
+    "vitesseX": 0,
+    "name": "Uranus",
+    "vitesseY": 6810,
+    "radius": 2.5362E7,
+    "positionX": 2.9247E12
+  },
+  {
+    "positionY": 0,
+    "color": "0x4169e1ff",
+    "mass": 1.024E26,
+    "vitesseX": 0,
+    "name": "Neptune",
+    "vitesseY": 5450,
+    "radius": 2.4764E7,
+    "positionX": 4.4715E12
+  }
+]
